@@ -1,0 +1,3 @@
+ALTER TABLE "Revenda"
+ADD COLUMN "status" VARCHAR(255) DEFAULT '',
+ADD COLUMN "logo_dark" VARCHAR(255) DEFAULT '';

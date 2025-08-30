@@ -1,0 +1,2 @@
+ALTER TABLE "Revenda"
+ADD COLUMN "login_image" VARCHAR(255) DEFAULT '';

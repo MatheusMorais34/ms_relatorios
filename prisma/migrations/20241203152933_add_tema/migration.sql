@@ -1,0 +1,21 @@
+CREATE TABLE "Themes" (
+    "id" SERIAL PRIMARY KEY,
+    "color_primary" VARCHAR(7) NOT NULL DEFAULT '#0062F2',
+    "color_secondary" VARCHAR(7) NOT NULL DEFAULT '#1EA0DA',
+    "color_tertiary" VARCHAR(7) NOT NULL DEFAULT '#f1008f',
+    "color_quaternary" VARCHAR(7) NOT NULL DEFAULT '#00004C',
+    "text_color" VARCHAR(7) NOT NULL DEFAULT '#1f2937',
+    "text_secondary_color" VARCHAR(7) NOT NULL DEFAULT '#FFFFFF',
+    "text_tertiary_color" VARCHAR(7) NOT NULL DEFAULT '#E3E3E3',
+    "bg_color" VARCHAR(7) NOT NULL DEFAULT '#eef2f6',
+    "card_color" VARCHAR(7) NOT NULL DEFAULT '#FFFFFF',
+    "sombra_primary" VARCHAR(7) NOT NULL DEFAULT '#F3F3F3',
+    "sombra_secondary" VARCHAR(7) NOT NULL DEFAULT '#E6E6E6',
+    "sombra_filter" VARCHAR(7) NOT NULL DEFAULT '#CED4DA',
+    "border_color" VARCHAR(7) NOT NULL DEFAULT '#e8f0fe',
+    "icon_primary" VARCHAR(7) NOT NULL DEFAULT '#64798C',
+    "button_color" VARCHAR(7) NOT NULL DEFAULT '#bfdbfe',
+    "type" TEXT NOT NULL DEFAULT 'light',
+    "revendaId" INT,
+    CONSTRAINT "fk_revenda" FOREIGN KEY ("revendaId") REFERENCES "Revenda" ("id") ON DELETE SET NULL ON UPDATE CASCADE
+);
